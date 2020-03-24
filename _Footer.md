@@ -1,1 +1,1 @@
-[Parameter List](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#advanced-usage)
+[Complete Parameter List](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#advanced-usage)
