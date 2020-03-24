@@ -17,7 +17,7 @@
   * [Download Only Specific Files](https://github.com/erlange/wbm-dl/wiki/05.08.-Download-Only-Specific-Files#download-only-specific-Files)
   * [Excluding Specific Files](https://github.com/erlange/wbm-dl/wiki/05.09.-Excluding-Specific-Files#excluding-specific-files)
   * [Download All HTTP Status Codes](https://github.com/erlange/wbm-dl/wiki/05.10.-Download-All-HTTP-Status-Codes#download-all-http-status-codes)
-  * [Download Multiple Files at a Time](httpshttps://github.com/erlange/wbm-dl/wiki/05.11.-Download-Multiple-Files-at-a-Time#download-multiple-files-at-a-Time)
+  * [Download Multiple Files at a Time](https://github.com/erlange/wbm-dl/wiki/05.11.-Download-Multiple-Files-at-a-Time#download-multiple-files-at-a-Time)
   * [Displaying the File List Without Downloading](https://github.com/erlange/wbm-dl/wiki/05.12.-Displaying-the-File-List-Without-Downloading#displaying-the-file-list-Without-downloading)
 * [**Log Files**](https://github.com/erlange/wbm-dl/wiki/06.-Log-Files#log-files)
   * [Log File Metadata](https://github.com/erlange/wbm-dl/wiki/06.-Log-Files#log-file-metadata)
