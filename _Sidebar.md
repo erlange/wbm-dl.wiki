@@ -5,7 +5,7 @@
   * [Source Code](https://github.com/erlange/wbm-dl/wiki/03.-Installation#Source-Code)
 * [**Basic Usage**](https://github.com/erlange/wbm-dl/wiki/04.-Basic-Usage#basic-usage)
   * [Specifying the URL to Download](https://github.com/erlange/wbm-dl/wiki/04.-Basic-Usage#specifying-the-url-to-download)
-  * [Output Directory](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#output-directory)
+  * [Output Directory](https://github.com/erlange/wbm-dl/wiki/05.01.-Output-Directory#output-directory)
 * [**Advanced Usage**](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#advanced-usage)
   * [Case Sensitive Parameter Names](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#case-sensitive-parameter-names)
   * [Downloading Snapshots for All Timestamps](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#downloading-snapshots-for-all-timestamps)
