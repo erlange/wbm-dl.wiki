@@ -24,4 +24,4 @@
 * [**Considerations**](https://github.com/erlange/wbm-dl/wiki/07.-Considerations#considerations)
   * [Avoid Mass-Scraping](https://github.com/erlange/wbm-dl/wiki/07.-Considerations#avoid-mass-scraping)
   * [Windows Long Filename Limitation](https://github.com/erlange/wbm-dl/wiki/07.-Considerations#windows-long-filename-limitation)
-* [**Contributing**](#contributing)
+* [**Contributing**](https://github.com/erlange/wbm-dl/wiki/08.-Contributing#contributing)
