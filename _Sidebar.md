@@ -1,5 +1,5 @@
-* [**Home**]()
-* [**Requirements**](#requirements)
+* [**Home**](https://github.com/erlange/wbm-dl/wiki/)
+* [**Requirements**](https://github.com/erlange/wbm-dl/wiki/Requirements#requirements)
 * [**Installation**](README.md#installation)
   * [Stand Alone Exexutable](#Stand-Alone-Exexutable)
   * [Source Code](#Source-Code)
