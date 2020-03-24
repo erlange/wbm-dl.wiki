@@ -9,7 +9,7 @@
 * [**Advanced Usage**](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#advanced-usage)
   * [Case Sensitive Parameter Names](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#case-sensitive-parameter-names)
   * [Downloading Snapshots for All Timestamps](https://github.com/erlange/wbm-dl/wiki/05.02.-Downloading-Snapshots-for-All-Timestamps#downloading-snapshots-for-all-timestamps)
-  * [From Timestamp](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#from-timestamp)
+  * [From Timestamp](https://github.com/erlange/wbm-dl/wiki/05.03.-From-Timestamp#from-timestamp)
   * [To Timestamp](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#to-timestamp)
   * [Limiting Between Two Timestamps](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#limiting-between-two-timestamps)
   * [Limiting The Number of Files to Download](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#limiting-the-number-of-files-to-Download)
