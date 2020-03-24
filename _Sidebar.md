@@ -2,7 +2,7 @@
 * [**Requirements**](https://github.com/erlange/wbm-dl/wiki/02.-Requirements#requirements)
 * [**Installation**](https://github.com/erlange/wbm-dl/wiki/03.-Installation#installation)
   * [Stand Alone Exexutable](https://github.com/erlange/wbm-dl/wiki/03.-Installation#Stand-Alone-Exexutable)
-  * [Source Code](https://https://github.com/erlange/wbm-dl/wiki/03.-Installation#Source-Code)
+  * [Source Code](https://github.com/erlange/wbm-dl/wiki/03.-Installation#Source-Code)
 * [**Basic Usage**](https://github.com/erlange/wbm-dl/wiki/04.-Basic-Usage#basic-usage)
   * [Specifying the URL to Download](https://github.com/erlange/wbm-dl/wiki/04.-Basic-Usage#specifying-the-url-to-download)
   * [Output Directory](https://github.com/erlange/wbm-dl/wiki/Basic-Usage#output-directory)
