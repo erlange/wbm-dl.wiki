@@ -8,7 +8,7 @@
   * [Output Directory](https://github.com/erlange/wbm-dl/wiki/05.01.-Output-Directory#output-directory)
 * [**Advanced Usage**](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#advanced-usage)
   * [Case Sensitive Parameter Names](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#case-sensitive-parameter-names)
-  * [Downloading Snapshots for All Timestamps](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#downloading-snapshots-for-all-timestamps)
+  * [Downloading Snapshots for All Timestamps](https://github.com/erlange/wbm-dl/wiki/05.02.-Downloading-Snapshots-for-All-Timestamps#downloading-snapshots-for-all-timestamps)
   * [From Timestamp](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#from-timestamp)
   * [To Timestamp](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#to-timestamp)
   * [Limiting Between Two Timestamps](https://github.com/erlange/wbm-dl/wiki/05.-Advanced-Usage#limiting-between-two-timestamps)
