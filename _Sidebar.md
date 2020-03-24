@@ -1,6 +1,6 @@
 
 * [**Requirements**](#requirements)
-* [**Installation**](#installation)
+* [**Installation**](README.md#installation)
   * [Stand Alone Exexutable](#Stand-Alone-Exexutable)
   * [Source Code](#Source-Code)
 * [**Basic Usage**](#basic-usage)
